@@ -1,0 +1,6 @@
+{
+  "name": "Vida de Conway — Simulador del Juego de la Vida",
+  "description": "Simulador interactivo del Juego de la Vida de Conway con controles de velocidad y cuadrícula, dibujo libre, galería de patrones, estadísticas en tiempo real, modo claro/oscuro, pantalla completa y exportación a un solo archivo HTML.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
